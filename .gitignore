@@ -50,3 +50,8 @@ logs/
 .DS_Store
 Thumbs.db
 
+# OCR 模型缓存
+*.tar
+*.tar.gz
+**/ch_PP-OCRv4_*
+**/ch_ppocr_*
